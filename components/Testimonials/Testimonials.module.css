@@ -1,0 +1,130 @@
+.section {
+  padding: var(--space-6xl) 0;
+  background: var(--color-white);
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(1.875rem, 4vw, 2.75rem);
+  text-align: center;
+  color: var(--color-black);
+  margin-bottom: var(--space-md);
+}
+
+.subheading {
+  text-align: center;
+  font-size: var(--font-size-lg);
+  color: var(--color-gray-dark);
+  margin-bottom: var(--space-4xl);
+}
+
+.slider {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+  min-height: 200px;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: var(--space-2xl);
+  opacity: 0;
+  transform: translateX(40px);
+  pointer-events: none;
+  transition: opacity 0.5s var(--ease-smooth), transform 0.5s var(--ease-smooth);
+}
+
+.slide.active {
+  position: relative;
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+.quote {
+  font-size: clamp(1.125rem, 2vw, 1.375rem);
+  line-height: 1.7;
+  color: var(--color-gray-900);
+  margin-bottom: var(--space-xl);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.name {
+  font-style: normal;
+  font-weight: 600;
+  font-size: var(--font-size-lg);
+  color: var(--color-black);
+}
+
+.role {
+  font-size: var(--font-size-sm);
+  color: var(--color-gold-dark);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xl);
+  margin-top: var(--space-2xl);
+}
+
+.navButton {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-gray-100);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  color: var(--color-black);
+  transition: background var(--duration-normal) var(--ease-smooth),
+    border-color var(--duration-normal) var(--ease-smooth),
+    transform var(--duration-normal) var(--ease-smooth);
+}
+
+.navButton:hover {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+}
+
+.navButton:focus {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+.dots {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  background: var(--color-gray-200);
+  border: none;
+  cursor: pointer;
+  transition: background var(--duration-normal) var(--ease-smooth),
+    transform var(--duration-normal) var(--ease-smooth);
+}
+
+.dot:hover {
+  background: var(--color-gray);
+}
+
+.dotActive {
+  background: var(--color-gold);
+  transform: scale(1.2);
+}

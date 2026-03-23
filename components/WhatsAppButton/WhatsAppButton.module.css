@@ -1,0 +1,39 @@
+.button {
+  position: fixed;
+  bottom: var(--space-2xl);
+  right: var(--space-2xl);
+  z-index: 998;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #25d366;
+  color: white;
+  border-radius: var(--radius-full);
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+  transition: transform var(--duration-normal) var(--ease-smooth),
+    box-shadow var(--duration-normal) var(--ease-smooth);
+}
+
+.button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+}
+
+.button:focus {
+  outline: 2px solid var(--color-black);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .button {
+    bottom: 90px;
+  }
+}
+
+@media (min-width: 769px) {
+  .button {
+    bottom: var(--space-2xl);
+  }
+}

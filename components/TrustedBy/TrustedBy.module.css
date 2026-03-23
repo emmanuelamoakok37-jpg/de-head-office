@@ -1,0 +1,73 @@
+.section {
+  padding: var(--space-3xl) 0;
+  background: var(--color-gray-100);
+}
+
+.section[data-visible="true"] .label {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.label {
+  text-align: center;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-gray-dark);
+  margin-bottom: var(--space-xl);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s var(--ease-smooth), transform 0.6s var(--ease-smooth);
+}
+
+.logos {
+  overflow: hidden;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 15%,
+    black 85%,
+    transparent
+  );
+}
+
+.marquee {
+  display: flex;
+  gap: var(--space-3xl);
+  animation: marquee 25s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.logoItem {
+  flex-shrink: 0;
+}
+
+.badge,
+.star {
+  display: inline-block;
+  padding: var(--space-sm) var(--space-lg);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-gray-dark);
+  background: white;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-gray-200);
+  transition: color var(--duration-normal) var(--ease-smooth),
+    border-color var(--duration-normal) var(--ease-smooth);
+}
+
+.logoItem:hover .badge,
+.logoItem:hover .star {
+  color: var(--color-gold-dark);
+  border-color: var(--color-gold);
+}
+
+.star {
+  color: var(--color-gold-dark);
+}

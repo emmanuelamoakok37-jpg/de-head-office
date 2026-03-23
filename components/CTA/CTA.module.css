@@ -1,0 +1,86 @@
+.section {
+  padding: var(--space-6xl) 0;
+  background: linear-gradient(135deg, var(--color-black) 0%, var(--color-gray-900) 100%);
+  color: var(--color-white);
+}
+
+.wrapper {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: var(--space-lg);
+  color: var(--color-white);
+}
+
+.subheading {
+  font-size: var(--font-size-lg);
+  color: var(--color-gray);
+  margin-bottom: var(--space-2xl);
+  line-height: 1.6;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  justify-content: center;
+}
+
+.primaryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md) var(--space-2xl);
+  min-height: 56px;
+  background: var(--color-gold);
+  color: var(--color-black);
+  font-weight: 600;
+  font-size: var(--font-size-lg);
+  border-radius: var(--radius-md);
+  transition: transform var(--duration-normal) var(--ease-smooth),
+    box-shadow var(--duration-normal) var(--ease-smooth);
+}
+
+.primaryCta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(201, 163, 78, 0.45);
+}
+
+.primaryCta:focus {
+  outline: 2px solid var(--color-gold-light);
+  outline-offset: 2px;
+}
+
+.secondaryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md) var(--space-2xl);
+  min-height: 56px;
+  background: transparent;
+  color: var(--color-white);
+  font-weight: 600;
+  font-size: var(--font-size-lg);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: var(--radius-md);
+  transition: border-color var(--duration-normal) var(--ease-smooth),
+    background var(--duration-normal) var(--ease-smooth),
+    transform var(--duration-normal) var(--ease-smooth);
+}
+
+.secondaryCta:hover {
+  border-color: var(--color-gold);
+  background: rgba(201, 163, 78, 0.1);
+  transform: translateY(-2px);
+}
+
+.secondaryCta:focus {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}

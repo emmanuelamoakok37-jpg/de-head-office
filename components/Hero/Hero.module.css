@@ -1,0 +1,189 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.heroImage {
+  object-fit: cover;
+  animation: heroZoom 20s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroImage {
+    animation: none;
+  }
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(11, 11, 11, 0.85) 0%,
+    rgba(11, 11, 11, 0.4) 50%,
+    rgba(11, 11, 11, 0.2) 100%
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-4xl) var(--space-lg);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+@media (min-width: 769px) {
+  .content {
+    grid-template-columns: 1fr 1fr;
+    padding: var(--space-6xl) var(--space-2xl);
+  }
+}
+
+.textPanel {
+  background: #ffffff;
+  padding: var(--space-2xl) var(--space-xl);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 25px 50px -12px rgba(11, 11, 11, 0.25);
+  max-width: 520px;
+  border: 1px solid rgba(11, 11, 11, 0.06);
+}
+
+@media (min-width: 769px) {
+  .textPanel {
+    padding: var(--space-3xl) var(--space-2xl);
+  }
+}
+
+.textBlock {
+  animation: fadeUp 0.8s var(--ease-smooth) forwards;
+}
+
+.headline {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--color-black);
+  margin-bottom: var(--space-lg);
+  animation: fadeUp 0.8s var(--ease-smooth) 0.1s forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.subheadline {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.6;
+  color: var(--color-gray-dark);
+  margin-bottom: var(--space-2xl);
+  max-width: 480px;
+  animation: fadeUp 0.8s var(--ease-smooth) 0.25s forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.ctaGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  animation: fadeUp 0.8s var(--ease-smooth) 0.4s forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.primaryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md) var(--space-2xl);
+  min-height: 52px;
+  background: var(--color-gold);
+  color: var(--color-black);
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  border-radius: var(--radius-md);
+  transition: transform var(--duration-normal) var(--ease-smooth),
+    box-shadow var(--duration-normal) var(--ease-smooth);
+}
+
+.primaryCta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(201, 163, 78, 0.4);
+}
+
+.primaryCta:focus {
+  outline: 2px solid var(--color-gold-light);
+  outline-offset: 2px;
+}
+
+.secondaryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md) var(--space-2xl);
+  min-height: 52px;
+  background: transparent;
+  color: var(--color-black);
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  border: 2px solid var(--color-gray-dark);
+  border-radius: var(--radius-md);
+  transition: border-color var(--duration-normal) var(--ease-smooth),
+    background var(--duration-normal) var(--ease-smooth),
+    transform var(--duration-normal) var(--ease-smooth);
+}
+
+.secondaryCta:hover {
+  border-color: var(--color-gold);
+  background: rgba(201, 163, 78, 0.12);
+  color: var(--color-black);
+  transform: translateY(-2px);
+}
+
+.visualBlock {
+  animation: fadeUp 0.8s var(--ease-smooth) 0.5s forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.imageWrapper {
+  position: relative;
+  aspect-ratio: 5/6;
+  max-width: 500px;
+  margin-inline: auto;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.visualImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-smooth);
+}
+
+.imageWrapper:hover .visualImage {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .visualBlock {
+    order: -1;
+  }
+}
