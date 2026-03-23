@@ -24,13 +24,12 @@ export default function Hero() {
       </div>
 
       <div className={styles.content}>
-        <div className={styles.textPanel}>
-          <div className={styles.textBlock}>
-            <h1 className={styles.headline}>Look Sharp. Feel Confident.</h1>
-            <p className={styles.subheadline}>
-              Premium grooming and beauty services tailored for both men and women.
-            </p>
-            <div className={styles.ctaGroup}>
+        <div className={styles.textBlock}>
+          <h1 className={styles.headline}>Look Sharp. Feel Confident.</h1>
+          <p className={styles.subheadline}>
+            Premium grooming and beauty services tailored for both men and women.
+          </p>
+          <div className={styles.ctaGroup}>
             <a
               href="#cta"
               className={styles.primaryCta}
@@ -46,20 +45,8 @@ export default function Hero() {
               View Services
             </a>
           </div>
-          </div>
         </div>
 
-        <div className={styles.visualBlock}>
-          <div className={styles.imageWrapper}>
-            <Image
-              src="/images/stations.png"
-              alt="Premium barber stations with gold-framed mirrors and professional grooming equipment"
-              fill
-              className={styles.visualImage}
-              sizes="(max-width: 768px) 100vw, 500px"
-            />
-          </div>
-        </div>
       </div>
     </section>
   );
